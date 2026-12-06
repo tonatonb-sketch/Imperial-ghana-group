@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Imperial Ghana Group — Your Gateway to Ghana</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--bg2:#f4f6fb;--tx:#10213f;--mut:#51607a;--navy:#0b1f4d;--gold:#c9a227;--fs:#1f4fd8;--gt:#7a1f5c;--ev:#1d8a4f;--bd:#dde3ee;--card:#fff;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1226;--bg2:#101b36;--tx:#eef2fb;--mut:#a9b5cc;--navy:#0b1f4d;--gold:#e0b93c;--fs:#6c92ff;--gt:#d27ab5;--ev:#4ec98a;--bd:#243457;--card:#13203f}}
+:root[data-theme="dark"]{--bg:#0a1226;--bg2:#101b36;--tx:#eef2fb;--mut:#a9b5cc;--navy:#0b1f4d;--gold:#e0b93c;--fs:#6c92ff;--gt:#d27ab5;--ev:#4ec98a;--bd:#243457;--card:#13203f}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));height:auto}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:#fff}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:16px;padding:12px 20px}
+.logo{font-weight:800;letter-spacing:.5px;text-decoration:none;white-space:nowrap}.logo b{color:var(--gold)}
+nav{display:flex;gap:14px;overflow-x:auto;flex:1;font-size:14px;scrollbar-width:none}
+nav a{text-decoration:none;white-space:nowrap;opacity:.9;padding:4px 0}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--gold);color:#10213f;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.wrap{max-width:1100px;margin:auto;padding:64px 20px}
+.hero{background:linear-gradient(135deg,#0b1f4d,#16337a);color:#fff}
+.hero .wrap{padding:96px 20px}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.1;margin:0 0 16px}
+.hero p{max-width:680px;font-size:18px;opacity:.92}
+.tag{color:var(--gold);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+h2{font-size:clamp(26px,4vw,36px);margin:6px 0 20px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px;border-top:5px solid var(--c,var(--gold))}
+.card h3{margin:0 0 8px}.card p{color:var(--mut);margin:0 0 14px}
+.fs{--c:var(--fs)}.gt{--c:var(--gt)}.ev{--c:var(--ev)}
+.alt-bg{background:var(--bg2)}
+ul.l{padding-left:20px;margin:0;color:var(--mut)}ul.l li{margin:5px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:10px 16px;border:1px solid var(--bd);background:var(--card);border-radius:999px;text-decoration:none;font-size:14px}.chip:hover{border-color:var(--gold)}
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.steps div{counter-increment:s;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px}
+.steps div::before{content:counter(s);display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#10213f;font-weight:800;align-items:center;justify-content:center;margin-bottom:8px}
+.note{border-left:4px solid var(--gold);background:var(--card);padding:14px 18px;border-radius:8px;color:var(--mut);margin-top:22px}
+.quote{font-size:20px;font-weight:600}
+form{display:grid;gap:12px;max-width:640px}
+label{font-size:14px;color:var(--mut);display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);width:100%}
+.two{display:grid;gap:12px;grid-template-columns:1fr 1fr}@media(max-width:560px){.two{grid-template-columns:1fr}}
+#ok{display:none;padding:14px;border-radius:10px;background:var(--bg2);border:1px solid var(--gold)}
+footer{background:var(--navy);color:#cdd6ea;text-align:center;padding:36px 20px;font-size:14px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="#accueil">IMPERIAL <b>GHANA</b> GROUP</a>
+<nav><a href="#groupe">Le groupe</a><a href="#family-service">Family Service</a><a href="#global-talk">Global Talk</a><a href="#english-vacation">English Vacation</a><a href="#ecoles">Écoles</a><a href="#entreprises">Entreprises</a><a href="#ressources">Ressources</a><a href="#temoignages">Témoignages</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact" style="padding:8px 16px;font-size:14px">Devis</a></div></header>
+
+<section class="hero" id="accueil"><div class="wrap">
+<div class="tag">Connecting People, Opportunities and Ghana.</div>
+<h1>Your Gateway to Ghana</h1>
+<p>Imperial Ghana Group accompagne les étudiants, travailleurs, familles, écoles et visiteurs dans leurs démarches, leur installation, leur apprentissage de l’anglais et leur découverte du Ghana.</p>
+<p style="margin-top:26px"><a class="btn" href="#groupe">Découvrir nos services</a> &nbsp; <a class="btn alt" href="#contact">Parler à un conseiller</a></p>
+</div></section>
+
+<section id="groupe"><div class="wrap">
+<div class="tag">Trois entités, une marque</div><h2>Nos services</h2>
+<div class="grid">
+<div class="card fs"><h3>Imperial Family Service</h3><p>Documentation, immigration, traduction et installation au Ghana.</p><a class="btn" href="#family-service">Découvrir Family Service</a></div>
+<div class="card gt"><h3>Imperial Global Talk</h3><p>Podcast et plateforme de conversations sur le Ghana, les opportunités, la culture et la vie des expatriés.</p><a class="btn" href="#global-talk">Écouter Global Talk</a></div>
+<div class="card ev"><h3>Imperial English Vacation</h3><p>Séjours linguistiques et vacances éducatives pour apprendre l’anglais et découvrir le Ghana.</p><a class="btn" href="#english-vacation">Voir les programmes</a></div>
+</div></div></section>
+
+<section class="alt-bg"><div class="wrap">
+<h2>Pour qui ?</h2>
+<div class="chips"><a class="chip" href="#family-service">Je suis étudiant</a><a class="chip" href="#entreprises">Je suis un travailleur expatrié</a><a class="chip" href="#family-service">Je viens visiter le Ghana</a><a class="chip" href="#family-service">Je cherche un logement</a><a class="chip" href="#ecoles">Je représente une école</a><a class="chip" href="#entreprises">Je suis une entreprise</a><a class="chip" href="#english-vacation">Je veux apprendre l’anglais</a><a class="chip" href="#english-vacation">Je veux organiser un séjour éducatif</a></div>
+<h2 style="margin-top:46px">Pourquoi Imperial Ghana Group ?</h2>
+<div class="grid"><ul class="l"><li>Accompagnement personnalisé</li><li>Connaissance du contexte ghanéen</li><li>Services en anglais et en français</li></ul><ul class="l"><li>Réseau de partenaires locaux</li><li>Suivi des dossiers</li><li>Solutions pour particuliers, familles, écoles et entreprises</li></ul></div>
+<h2 style="margin-top:46px">Comment ça marche ?</h2>
+<div class="steps"><div>Le client nous contacte</div><div>Nous analysons son besoin</div><div>Nous envoyons une proposition</div><div>Nous l’accompagnons jusqu’à la réalisation du service</div></div>
+</div></section>
+
+<section id="family-service"><div class="wrap">
+<div class="tag" style="color:var(--fs)">Imperial Family Service</div><h2>Settle in Ghana with confidence.</h2>
+<p style="color:var(--mut)">Nous aidons les étudiants, travailleurs, visiteurs, familles et expatriés à gérer leurs démarches et leur installation au Ghana.</p>
+<div class="grid">
+<div class="card fs"><h3>Documentation et immigration</h3><ul class="l"><li>Resident permit étudiant</li><li>Working permit</li><li>Non-Citizen Ghana Card</li><li>Visiteurs et courts séjours</li><li>Orientation longs séjours</li><li>Renouvellement et suivi des dossiers</li><li>Préparation des documents</li></ul></div>
+<div class="card fs"><h3>Traduction et communication</h3><ul class="l"><li>Traduction anglais-français et français-anglais</li><li>Documents administratifs</li><li>Rédaction de lettres</li><li>Interprétation et accompagnement linguistique</li></ul></div>
+<div class="card fs"><h3>Installation et relocation</h3><ul class="l"><li>Recherche de logements</li><li>Mise en relation avec propriétaires et agences</li><li>Accueil à l’aéroport</li><li>Orientation locale</li><li>Assistance aux familles</li><li>Prestataires fiables</li></ul></div>
+</div>
+<p style="margin-top:22px"><a class="btn" href="#contact">Demander une consultation</a></p>
+<div class="note"><b>Mention importante :</b> Imperial Family Service fournit un accompagnement administratif et ne garantit pas la décision finale des autorités compétentes. Aucun permis n’est garanti. Pour les situations juridiques ou sensibles, nous collaborons avec des professionnels compétents et agréés.</div>
+</div></section>
+
+<section id="global-talk" class="alt-bg"><div class="wrap">
+<div class="tag" style="color:var(--gt)">Imperial Global Talk</div><h2>Understand Ghana. Connect with the world.</h2>
+<p style="color:var(--mut)">La plateforme média du groupe : podcast, interviews, vidéos et conversations sur le Ghana et les opportunités internationales.</p>
+<div class="chips"><span class="chip">Étudier au Ghana</span><span class="chip">Travailler et entreprendre</span><span class="chip">Vie des expatriés</span><span class="chip">Documentation et immigration</span><span class="chip">Culture ghanéenne</span><span class="chip">Apprentissage de l’anglais</span><span class="chip">Témoignages</span><span class="chip">Éducation</span><span class="chip">Voyages et échanges culturels</span></div>
+<div class="grid" style="margin-top:24px"><div class="card gt"><h3>Derniers épisodes</h3><p>Les premiers épisodes arrivent bientôt.</p></div><div class="card gt"><h3>Devenir invité</h3><p>Proposez une interview ou un sujet.</p><a class="btn" href="#contact">Proposer</a></div><div class="card gt"><h3>Partenariat et sponsoring</h3><p>Collaboration média, sponsoring de l’émission.</p><a class="btn" href="#contact">Nous écrire</a></div></div>
+</div></section>
+
+<section id="english-vacation"><div class="wrap">
+<div class="tag" style="color:var(--ev)">Imperial English Vacation</div><h2>Learn English. Discover Ghana.</h2>
+<p style="color:var(--mut)">Séjours linguistiques et éducatifs au Ghana pour les élèves, étudiants, familles et groupes internationaux.</p>
+<div class="grid">
+<div class="card ev"><h3>Élèves</h3><ul class="l"><li>Cours d’anglais</li><li>Activités culturelles</li><li>Visites éducatives et excursions</li><li>Encadrement, hébergement, transport</li></ul></div>
+<div class="card ev"><h3>Écoles</h3><ul class="l"><li>Voyages scolaires</li><li>Échanges culturels</li><li>Immersion linguistique</li><li>Programmes personnalisés</li></ul></div>
+<div class="card ev"><h3>Familles et adultes</h3><ul class="l"><li>Anglais pratique</li><li>Immersion culturelle</li><li>Hébergement et excursions</li><li>Programme personnalisé</li></ul></div>
+</div>
+<div class="note"><b>Sécurité et encadrement des mineurs :</b> autorisations parentales, contacts d’urgence, supervision, règles d’hébergement, transport sécurisé, protection des enfants et procédures en cas d’urgence.</div>
+<p style="margin-top:22px"><a class="btn" href="#contact">Demander un programme personnalisé</a></p>
+</div></section>
+
+<section id="ecoles" class="alt-bg"><div class="wrap"><h2>Pour les écoles</h2>
+<p class="quote">Organisez un séjour linguistique, culturel ou éducatif au Ghana.</p>
+<ul class="l"><li>Programmes, encadrement, hébergement et transport</li><li>Activités culturelles</li><li>Formulaire de partenariat et programme sur mesure</li></ul>
+<p><a class="btn" href="#contact">Devenir école partenaire</a></p></div></section>
+
+<section id="entreprises"><div class="wrap"><h2>Pour les entreprises</h2>
+<p class="quote">Facilitez l’installation et l’accompagnement de vos employés expatriés.</p>
+<ul class="l"><li>Working permit et Non-Citizen Ghana Card</li><li>Logement, traduction, accueil et installation</li><li>Accompagnement des familles et suivi administratif</li></ul>
+<p><a class="btn" href="#contact">Demander un devis</a></p></div></section>
+
+<section id="ressources" class="alt-bg"><div class="wrap"><h2>Ressources</h2>
+<div class="grid"><div class="card"><h3>Comment préparer son arrivée au Ghana ?</h3></div><div class="card"><h3>Étudier au Ghana : les premières démarches</h3></div><div class="card"><h3>Que prévoir pour un séjour linguistique ?</h3></div><div class="card"><h3>Les erreurs à éviter dans un dossier</h3></div><div class="card"><h3>Comment choisir un logement à Accra ?</h3></div><div class="card"><h3>Guides et FAQ</h3></div></div>
+<p style="color:var(--mut)">Articles et guides téléchargeables bientôt disponibles.</p></div></section>
+
+<section id="temoignages"><div class="wrap"><h2>Témoignages</h2><p style="color:var(--mut)">Les premiers témoignages de nos clients, étudiants et partenaires seront publiés ici.</p></div></section>
+
+<section id="contact" class="alt-bg"><div class="wrap"><h2>Parler à un conseiller</h2>
+<form id="f">
+<div class="two"><label>Nom complet<input required name="nom"></label><label>Nationalité<input name="nat"></label></div>
+<div class="two"><label>Pays de résidence<input name="pays"></label><label>Numéro WhatsApp<input name="wa" type="tel"></label></div>
+<label>Email<input required type="email" name="email"></label>
+<label>Service recherché<select name="svc" required><option value="">Choisir…</option><option>Family Service — documentation, traduction, relocation</option><option>English Vacation — programmes, écoles, logistique</option><option>Global Talk — invités, production, partenariats média</option><option>Commercial — écoles, entreprises, contrats</option><option>Communication — emails, devis, documents</option></select></label>
+<label>Message<textarea rows="4" name="msg"></textarea></label>
+<button class="btn" type="submit">Envoyer ma demande</button>
+<div id="ok" role="status">Merci ! Votre demande a bien été préparée. (Démo : l’envoi réel sera relié à votre email/CRM.)</div>
+</form></div></section>
+
+<footer><b>Imperial Ghana Group</b> — Connecting People, Opportunities and Ghana.<br>Imperial Family Service · Imperial Global Talk · Imperial English Vacation<br><span style="opacity:.7">Accompagnement administratif : aucune décision des autorités n’est garantie.</span></footer>
+<a class="btn fab" href="#contact">Parler à un conseiller</a>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});
+</script>
+</body>
+</html>
