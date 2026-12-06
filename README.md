@@ -1,1 +1,1 @@
-# Imperial-ghana-group
+# Imperial group ghana
