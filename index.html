@@ -46,7 +46,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:va
 .nav{max-width:1120px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 20px;flex-wrap:wrap}
 .logo{font-weight:800;letter-spacing:.4px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}.logo b{color:var(--gold)}.gh{font-size:12px;border:1.5px solid #fff;border-radius:5px;padding:0 5px;line-height:18px}.flag{width:27px;height:18px;border-radius:3px;display:block}
 nav{display:flex;gap:16px;overflow-x:auto;flex:1;font-size:14px;scrollbar-width:none}
-nav a{text-decoration:none;white-space:nowrap;opacity:.9;padding:10px 0}nav a:hover{color:var(--gold)}
+nav a{flex:none;text-decoration:none;white-space:nowrap;opacity:.9;padding:10px 0}nav a:hover{color:var(--gold)}
 .lang{display:flex;border:1px solid rgba(255,255,255,.4);border-radius:999px;overflow:hidden}
 .lang button{background:none;border:0;color:#fff;font:inherit;font-size:13px;font-weight:700;padding:8px 12px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--gold);color:#10213f}
@@ -65,20 +65,50 @@ nav a{text-decoration:none;white-space:nowrap;opacity:.9;padding:10px 0}nav a:ho
 </div></header>
 
 <style>
-.hero{background:linear-gradient(135deg,#0b1f4d 0%,#16337a 70%,#1f4fd8 130%);color:#fff;position:relative;overflow:hidden}
+.hero{background:#0b1f4d;color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,31,77,.9) 0%,rgba(11,31,77,.55) 42%,rgba(11,31,77,0) 75%)}
+@media(max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(11,31,77,.85) 0%,rgba(11,31,77,.6) 60%,rgba(11,31,77,.2) 100%)}}
+.hero h1,.hero p{text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .hero .wrap{display:grid;gap:30px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;padding-block:clamp(56px,8vw,96px)}
 .hero h1{font-size:clamp(36px,6vw,58px);line-height:1.05;margin:0 0 16px;text-wrap:balance}
 .hero p{font-size:18px;opacity:.92;max-width:600px}
 .hero .tag{color:var(--gold)}
 .hero .ghost{background:transparent;color:#fff;border:2px solid #fff;margin-left:8px}
-.ents{display:grid;gap:12px}
-.ent{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px;text-decoration:none}
-.ent:hover{background:rgba(255,255,255,.14)}
+.ents{display:grid;gap:10px;max-width:420px;justify-self:end;width:100%}
+.ent{display:flex;gap:14px;align-items:center;background:rgba(11,31,77,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 16px;text-decoration:none}
+.ent:hover{background:rgba(11,31,77,.8)}
 .dot{flex:none;width:14px;height:14px;border-radius:50%;background:var(--c)}
 .ent b{display:block}.ent small{opacity:.8}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .ghost{margin:10px 0 0}}
 </style>
-<section class="hero" id="accueil"><div class="wrap">
+<section class="hero" id="accueil"><svg class="scene" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4d"/><stop offset=".4" stop-color="#34509e"/><stop offset=".72" stop-color="#d9773f"/><stop offset="1" stop-color="#f2b544"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e09a45"/><stop offset=".25" stop-color="#2c4a8a"/><stop offset="1" stop-color="#0b1f4d"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+<g id="palm"><path d="M0 0c4-60 10-120 4-190" stroke="#071433" stroke-width="9" fill="none" stroke-linecap="round"/><g fill="#071433" transform="translate(4 -190)"><path d="M0 0c-40-30-90-25-120 5 40-15 80-12 120-5z"/><path d="M0 0c-30-45-75-60-110-50 40 5 75 25 110 50z"/><path d="M0 0c40-30 90-25 120 5-40-15-80-12-120-5z"/><path d="M0 0c30-45 75-60 110-50-40 5-75 25-110 50z"/><path d="M0 0c-5-40 5-70 25-85-10 30-15 55-25 85z"/></g></g>
+</defs>
+<rect width="1600" height="520" fill="url(#sky)"/>
+<circle cx="1180" cy="490" r="150" fill="url(#sun)"/>
+<circle cx="1180" cy="500" r="52" fill="#ffe08a"/>
+<rect y="512" width="1600" height="188" fill="url(#sea)"/>
+<g fill="#ffe08a" opacity=".55"><rect x="1120" y="530" width="120" height="4" rx="2"/><rect x="1140" y="548" width="80" height="3" rx="2"/><rect x="1155" y="566" width="50" height="3" rx="2"/></g>
+<g fill="#0e2457" opacity=".9"><path d="M0 520h1600v8H0z"/></g>
+<g fill="#081633">
+<path d="M860 600h460v20H860z"/>
+<path d="M890 330h400v270h-70v-120a40 40 0 0 0-80 0v120h-100v-150a50 50 0 0 0-100 0v150h-50v-120a40 40 0 0 0-80 0z"/>
+<path d="M880 318h420v18H880z"/>
+<path d="M1090 190l14 43h45l-36 27 14 43-37-27-37 27 14-43-36-27h45z"/>
+<path d="M1060 318v-14h60v14z"/>
+<path d="M600 650c120-40 300-45 520-40s400 10 480 0v50H600z"/>
+</g>
+<use href="#palm" transform="translate(1450 640) scale(1.15)"/>
+<use href="#palm" transform="translate(1520 655) scale(.85) rotate(6)"/>
+<use href="#palm" transform="translate(780 650) scale(.8) rotate(-5)"/>
+<g fill="#ffe08a" opacity=".8"><circle cx="300" cy="90" r="1.6"/><circle cx="520" cy="60" r="1.2"/><circle cx="700" cy="120" r="1.4"/><circle cx="150" cy="180" r="1.2"/><circle cx="420" cy="200" r="1"/></g>
+<g stroke="#081633" stroke-width="3" fill="none" stroke-linecap="round"><path d="M980 220q10-8 20 0q10-8 20 0"/><path d="M1300 250q8-6 16 0q8-6 16 0"/></g>
+</svg><div class="wrap">
 <div>
 <div class="tag">Connecting People, Opportunities and Ghana.</div>
 <h1>Your Gateway to Ghana</h1>
